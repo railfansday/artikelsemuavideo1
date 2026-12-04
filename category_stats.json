@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-03T07:11:26.218290",
-  "total_articles": 1287,
+  "generated_at": "2026-12-04T08:16:29.690554",
+  "total_articles": 1247,
   "by_category": {
-    "General": 879,
-    "AI & Tech": 214,
-    "EV & Auto": 15,
-    "Business & Policy": 33,
-    "Gadgets": 63,
-    "Hardware & Chips": 83
+    "General": 865,
+    "AI & Tech": 205,
+    "Gadgets": 47,
+    "Business & Policy": 44,
+    "EV & Auto": 13,
+    "Hardware & Chips": 73
   },
   "top_sources": {
-    "Tomshardware": 146,
-    "Forbes": 136,
-    "Digitaltrends": 118,
-    "Eurogamer": 101,
-    "Dexerto": 99,
-    "Polygon": 92,
-    "Nature": 86,
-    "Fastcompany": 73,
-    "Kotaku": 73,
-    "Space": 66,
+    "Forbes": 117,
+    "Digitaltrends": 115,
+    "Eurogamer": 113,
+    "Tomshardware": 99,
+    "Dexerto": 97,
+    "Nature": 91,
+    "Kotaku": 89,
+    "Fastcompany": 79,
     "Sciencedaily": 60,
-    "Gamespot": 48,
-    "Gizmodo": 46,
-    "Entrepreneur": 39,
-    "Zdnet": 30
+    "Polygon": 57,
+    "Space": 57,
+    "Gamespot": 55,
+    "Gizmodo": 54,
+    "Entrepreneur": 43,
+    "Zdnet": 34
   }
 }
