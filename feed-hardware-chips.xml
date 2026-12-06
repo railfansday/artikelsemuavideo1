@@ -4,8 +4,68 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 06:14:53 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:10:21 -0000</lastBuildDate>
     
+            <item>
+                <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-2802.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-2802.html</guid>
+                <description>Sources indicate that researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical a...</description>
+            </item>
+            <item>
+                <title>Industry News: Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-windows-is-getting-the-open-source-nvidia-gpu-drive-2790.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-windows-is-getting-the-open-source-nvidia-gpu-drive-2790.html</guid>
+                <description>According to recent reports, nvdriver, the open-source Nvidia GPU driver on Linux, is coming to Windows; the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much more. The Linux version already showed great perfor...</description>
+            </item>
+            <item>
+                <title>Fresh programmable photonic chip can control how fast light moves</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-2783.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-2783.html</guid>
+                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
+            </item>
+            <item>
+                <title>MIT’s upcoming lidar chip could give self-driving cars a wider view</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/mits-upcoming-lidar-chip-could-give-self-driving-cars-a-wider-vie-2781.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/mits-upcoming-lidar-chip-could-give-self-driving-cars-a-wider-vie-2781.html</guid>
+                <description>In a recent development, lidar technology uses pulses of infrared light to calculate distances and create detailed 3D maps of the surrounding environment. This allows autonomous vehicles to detect objects in their path and respond promptly. However, conventional lidar sensors are...</description>
+            </item>
+            <item>
+                <title>Steam game lets you build your own GPU from scratch</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/steam-game-lets-you-build-your-own-gpu-from-scratch-2771.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/steam-game-lets-you-build-your-own-gpu-from-scratch-2771.html</guid>
+                <description>In a recent development, GPUs have gone from a mostly gaming-focused hardware product into a global commodity powering the artificial intelligence wave that every business wants to get involved in. This has led to shortages that caused prices to spike due to the lack of supply of...</description>
+            </item>
+            <item>
+                <title>Investors Are Reportedly Alarmed That Nvidia’s Quarterly SEC Filing Is Late</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/investors-are-reportedly-alarmed-that-nvidias-quarterly-sec-filin-2769.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/investors-are-reportedly-alarmed-that-nvidias-quarterly-sec-filin-2769.html</guid>
+                <description>This is an inopportune time for a tech giant to be bad at paperwork. → Read original article...</description>
+            </item>
+            <item>
+                <title>Oh, So That’s How Ugly Sonic Got Into the ‘Chip n’ Dale’ Movie</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/oh-so-thats-how-ugly-sonic-got-into-the-chip-n-dale-movie-2755.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/oh-so-thats-how-ugly-sonic-got-into-the-chip-n-dale-movie-2755.html</guid>
+                <description>Once upon a time, the world couldn't stand Ugly Sonic, but then 'Chip n' Dale' helped make him a star. → Read original article...</description>
+            </item>
+            <item>
+                <title>Latest Update: Nvidia, look away. Intel just launched a Super GPU before you did</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-nvidia-look-away-intel-just-launched-a-super-gpu-be-2743.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-nvidia-look-away-intel-just-launched-a-super-gpu-be-2743.html</guid>
+                <description>Intel's first Super-branded Arc GPU brings higher clock speeds, 32GB VRAM and a 260W power budget. Its final price, however, remains unknown. → Read original article...</description>
+            </item>
+            <item>
+                <title>Intel has agreed there is a Hyper-Threading flaw across multiple CPU generations, and a fix may never arrive</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-has-agreed-there-is-a-hyper-threading-flaw-across-multiple--2735.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-has-agreed-there-is-a-hyper-threading-flaw-across-multiple--2735.html</guid>
+                <description>Sources indicate that intel has documented a Hyper-Threading flaw affecting multiple generations of its processors, with no hardware fix presently planned. The concern could delay instruction execution under specific conditions, but its real-world impact remains unclear. → Read o...</description>
+            </item>
+            <item>
+                <title>At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/at-least-300-companies-routed-108-million-in-nvidia-gpus-to-russi-2733.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/at-least-300-companies-routed-108-million-in-nvidia-gpus-to-russi-2733.html</guid>
+                <description>Recent findings suggest that nvidia is facing a massive investigation into how China can get its most advanced chips despite Washington’s efforts to control their exports. However, it seems this isn’t the company’s only problem, as an investigation sponsored by Finland's public b...</description>
+            </item>
             <item>
                 <title>Cambridge scientists create a $10 chip that could put a medical lab on your wrist</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-2695.html</link>
@@ -35,66 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-slashes-890-off-the-rtx-5070-powered-hp-hyperx-omen-15-g-2558.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-slashes-890-off-the-rtx-5070-powered-hp-hyperx-omen-15-g-2558.html</guid>
                 <description>Gaming laptops have become much more expensive because of the ongoing global memory crisis. However, if you are looking for a solid machine that can handle 1440p gaming, the HP HyperX Omen 15 is available for $1,499.99 at Best Buy, down from its original price of $2,389.99. That’...</description>
-            </item>
-            <item>
-                <title>Tech Report: Corsair TC80 Gaming Chair Review: A balance of affordability and comfort</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-corsair-tc80-gaming-chair-review-a-balance-of-afforda-2550.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-corsair-tc80-gaming-chair-review-a-balance-of-afforda-2550.html</guid>
-                <description>If affordability and comfort are the goal, the Corsair TC80 Gaming Chair delivers. While it lacks a few of the premium features found in more expensive chairs, it makes up for it with its premium build, smart and streamlined design and consumer-friendly price point. Adjustable Re...</description>
-            </item>
-            <item>
-                <title>Breaking: Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-nvidia-misses-deadline-to-file-quarterly-report-over-mat-2479.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-nvidia-misses-deadline-to-file-quarterly-report-over-mat-2479.html</guid>
-                <description>"Senior management failed to report their relationships as required...". → Read original article...</description>
-            </item>
-            <item>
-                <title>Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-qu-2478.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-qu-2478.html</guid>
-                <description>The manufacturer stated it had identified deficiencies in its financial controls and was investigating possible export control violations. → Read original article...</description>
-            </item>
-            <item>
-                <title>Latest Update: Intel’s Nova Lake processors will not require new CPU cooler</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-intels-nova-lake-processors-will-not-require-new-cp-2458.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-intels-nova-lake-processors-will-not-require-new-cp-2458.html</guid>
-                <description>According to recent reports, intel’s Core Ultra Series 4 has been officially confirmed and will launch January at CES 2027. Based on the Nova Lake architecture, the upcoming lineup is set to introduce the newly introduced LGA 1954 socket. This means that upgrading to the next gen...</description>
-            </item>
-            <item>
-                <title>Breaking: Score a huge $660 discount on this 1440p gaming PC with an RTX 5060 Ti 16GB, now $1,639</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-score-a-huge-660-discount-on-this-1440p-gaming-pc-with-a-2412.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-score-a-huge-660-discount-on-this-1440p-gaming-pc-with-a-2412.html</guid>
-                <description>Sources indicate that building a pre-built is the best value way to start PC gaming, and Best Buy has a deal to get you started. You can pick up this Skytech Gaming King95 machine with an RTX 5060 Ti 16GB GPU, giving you 1440p gaming power for only $1,639.99 right now, along with...</description>
-            </item>
-            <item>
-                <title>US senators grill Jensen Huang on chip smuggling during brutal hearing</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-he-2371.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-he-2371.html</guid>
-                <description>Nvidia founder and CEO Jensen Huang faced the U.S. Senate yesterday and was brutally rebuked by lawmakers during the live hearing. The entire public testimony has been streamed via C-SPAN on YouTube, lasting a little over three hours, with multiple senators asking Mr. Huang about...</description>
-            </item>
-            <item>
-                <title>AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese--2355.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese--2355.html</guid>
-                <description>It has been revealed that an AMD chip very similar to that used in the Steam Deck has been found in Chinese brand Firebat's latest laptop release. Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec'd out with a Ryzen 5 7525...</description>
-            </item>
-            <item>
-                <title>Intel Foundry customers mulling equity investments, CFO reveals</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-foundry-customers-mulling-equity-investments-cfo-reveals-2339.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-foundry-customers-mulling-equity-investments-cfo-reveals-2339.html</guid>
-                <description>Sources indicate that some of Intel Foundry's customers have expressed interest in making equity investments in Intel in a bid to ensure that the firm has enough capacity to serve their needs and secure that capacity for their silicon, the company's chief financial officer, David...</description>
-            </item>
-            <item>
-                <title>Industry News: Jensen Huang’s Testimony Was A Disaster For Nvidia. What’s Next?</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-jensen-huangs-testimony-was-a-disaster-for-nvidia-w-2325.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-jensen-huangs-testimony-was-a-disaster-for-nvidia-w-2325.html</guid>
-                <description>Jensen Huang's testimony before congress raises even more pressing questions about the Nvidia CEO's leadership and the board's oversight. → Read original article...</description>
-            </item>
-            <item>
-                <title>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/author-correction-delayed-electronhole-recombination-in-a-pseudo--2290.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/author-correction-delayed-electronhole-recombination-in-a-pseudo--2290.html</guid>
-                <description>The Original Article  was published on 28 October 2026. Correction to: Nature https://doi.org/10.1038/s41586-026-11223-x Published online 28 October 2026. In the version of this article initially published, in Fig. 2d, due to a figure preparation error, the example transients sho...</description>
             </item>
 </channel>
 </rss>
