@@ -4,97 +4,97 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:40:35 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:06:16 -0000</lastBuildDate>
     
+            <item>
+                <title>Latest Update: AMD’s upcoming FSR Diamond might compete with DLSS 5</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-amds-upcoming-fsr-diamond-might-compete-with-dlss-5-3080.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-amds-upcoming-fsr-diamond-might-compete-with-dlss-5-3080.html</guid>
+                <description>In a recent development, in an interview with Geoff Keighley, AMD Senior Vice President Jack Huynh confirmed the manufacturer is working on neural rendering, expanding its suite of upscaling tools and potentially competing with Nvidia’s DLSS 5 with its upcoming FSR Diamond. Huynh...</description>
+            </item>
+            <item>
+                <title>Latest Update: Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-save-412-on-an-1080p-gaming-pc-with-a-rtx-5060-and--3075.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-save-412-on-an-1080p-gaming-pc-with-a-rtx-5060-and--3075.html</guid>
+                <description>Sources indicate that there's a chance to pick up a budget-friendly rig for 1080p gaming with a decent discount right now before the holidays. Thanks to Newegg, this ABS Cyclone Aqua gaming PC is on sale for $1,187.49, fitted with an RTX 5060 and a 10-core Intel CPU. That's a $41...</description>
+            </item>
+            <item>
+                <title>'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and--3072.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and--3072.html</guid>
+                <description>In a recent development, when you run a company that operates dozens of 300mm logic semiconductor production facilities each costing more than most countries' annual budgets, more than all your rivals combined, you can sprinkle some humor when addressing your fab equipment-making...</description>
+            </item>
+            <item>
+                <title>Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th--3066.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th--3066.html</guid>
+                <description>According to recent reports, intel now lists a Hyper-Threading (HT) bug that impacts 12th, 13th, and 14th Gen Core CPUs, where one thread can delay the other on the same core and cause unexpected behavior, as “No Fix.” This means Intel has no looks to fix the bug, but a BIOS patc...</description>
+            </item>
+            <item>
+                <title>Finally, a Reason to Be Excited for Next-Gen Gaming Monitors</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/finally-a-reason-to-be-excited-for-next-gen-gaming-monitors-3058.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/finally-a-reason-to-be-excited-for-next-gen-gaming-monitors-3058.html</guid>
+                <description>TCL is promising more screens that will make you feel a little better about unaffordable upgrades to your gaming PC. → Read original article...</description>
+            </item>
+            <item>
+                <title>Intel Nova Lake laptops have leaked on Amazon, giving us an early look at 2027 hardware</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-laptops-have-leaked-on-amazon-giving-us-an-early--3020.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-laptops-have-leaked-on-amazon-giving-us-an-early--3020.html</guid>
+                <description>Two unreleased ASUS laptops featuring Intel Nova Lake-H processors have surfaced on Amazon Italy, revealing hardware specifications, provisional pricing, and surprisingly early estimated delivery dates ahead of their official announcements. → Read original article...</description>
+            </item>
+            <item>
+                <title>MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/minimax-says-its-m4-model-on-huaweis-ascend-950dt-matches-rivals--3013.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/minimax-says-its-m4-model-on-huaweis-ascend-950dt-matches-rivals--3013.html</guid>
+                <description>Chinese AI lab MiniMax released the 2.74-trillion-parameter M4 AI model, pegging performance at 1,589 tokens per second per chip at 100 tokens per second per user, on the Huawei Ascend 950DT AI accelerator. The firm claims that it can match peers on Nvidia’s GB300 and beat all GB...</description>
+            </item>
+            <item>
+                <title>Intel’s Raptor Lake Next may save your DDR4 stash by recycling 2022 chips again</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-raptor-lake-next-may-save-your-ddr4-stash-by-recycling-202-2997.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-raptor-lake-next-may-save-your-ddr4-stash-by-recycling-202-2997.html</guid>
+                <description>Leaked specs for Intel's Raptor Lake Next, sold as Core 2000, show tweaked 2022 chips that reportedly keep LGA 1700 and DDR4 support. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Samsung’s 32-inch Odyssey G8 4K OLED gaming monitor is now an incredible $400 (36%) off right now</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-2976.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-samsungs-32-inch-odyssey-g8-4k-oled-gaming-monitor-is-2976.html</guid>
+                <description>If you’re looking to upgrade to a premium 4K monitor, Samsung’s 32-inch Odyssey OLED G8 G80SH 4K gaming monitor is on sale at W00t! at an all-time low price of $699.99. A whopping $400 (36%) off the reference price. The monitor is built for speed and contrast, sporting a 240Hz re...</description>
+            </item>
+            <item>
+                <title>Tech Report: Breaking Ground On Newly introduced Era Of US Semiconductor Leadership</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-breaking-ground-on-newly-introduced-era-of-us-semicon-2946.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-breaking-ground-on-newly-introduced-era-of-us-semicon-2946.html</guid>
+                <description>This event strengthens an ecosystem that helps mitigate supply chain risks borne out of an overdependence on overseas locations. → Read original article...</description>
+            </item>
+            <item>
+                <title>Breaking: Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-intel-core-2000-raptor-lake-next-desktop-and-mobile-sku--2942.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-intel-core-2000-raptor-lake-next-desktop-and-mobile-sku--2942.html</guid>
+                <description>Leaker jaykihn0 on X posted SKUs for Raptor Lake Next chips, comparing them to previous Raptor Lake chips across both desktop and mobile. According to the lists, Intel is set to offer four SKUs on desktop, which will be competing for a spot among the best CPU for gaming, and thre...</description>
+            </item>
+            <item>
+                <title>Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement--2926.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement--2926.html</guid>
+                <description>Recent findings suggest that an Nvidia investor, Rob Jennis, has filed a complaint against Nvidia over Jensen Huang's reinstatement as CEO in the Delaware Chancery Court, as reported by Bloomberg. The case is the first to come against Nvidia after Huang's public testimony in fron...</description>
+            </item>
+            <item>
+                <title>Nobody Got Permission From Sega To Put Ugly Sonic In The Chip ‘N Dale Movie: ‘Every Single Sentence He Indicates Has To Be Something The Real Sonic Would Never Say’</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-d-2912.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-d-2912.html</guid>
+                <description>Disney's lawyers helped one of the movie's best jokes happen. → Read original article...</description>
+            </item>
+            <item>
+                <title>Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/confirmed-acer-and-best-buys-1300-gaming-handheld-price-was-too-g-2866.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/confirmed-acer-and-best-buys-1300-gaming-handheld-price-was-too-g-2866.html</guid>
+                <description>It has been revealed that were you excited by the possibility of getting today’s best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you’d pay for an Intel G3 Extreme-equipped MSI? I’m afraid that’s not in the cards — turns out only Acer’s first shipment of...</description>
+            </item>
             <item>
                 <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-2802.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-2802.html</guid>
                 <description>Sources indicate that researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical a...</description>
-            </item>
-            <item>
-                <title>Industry News: Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-windows-is-getting-the-open-source-nvidia-gpu-drive-2790.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-windows-is-getting-the-open-source-nvidia-gpu-drive-2790.html</guid>
-                <description>According to recent reports, nvdriver, the open-source Nvidia GPU driver on Linux, is coming to Windows; the custom driver unlocks more VRAM bandwidth, removes NVENC restrictions, allows PCIe Peer-to-Peer communication, and much more. The Linux version already showed great perfor...</description>
-            </item>
-            <item>
-                <title>Fresh programmable photonic chip can control how fast light moves</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-2783.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-2783.html</guid>
-                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
-            </item>
-            <item>
-                <title>MIT’s upcoming lidar chip could give self-driving cars a wider view</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/mits-upcoming-lidar-chip-could-give-self-driving-cars-a-wider-vie-2781.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/mits-upcoming-lidar-chip-could-give-self-driving-cars-a-wider-vie-2781.html</guid>
-                <description>In a recent development, lidar technology uses pulses of infrared light to calculate distances and create detailed 3D maps of the surrounding environment. This allows autonomous vehicles to detect objects in their path and respond promptly. However, conventional lidar sensors are...</description>
-            </item>
-            <item>
-                <title>Steam game lets you build your own GPU from scratch</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/steam-game-lets-you-build-your-own-gpu-from-scratch-2771.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/steam-game-lets-you-build-your-own-gpu-from-scratch-2771.html</guid>
-                <description>In a recent development, GPUs have gone from a mostly gaming-focused hardware product into a global commodity powering the artificial intelligence wave that every business wants to get involved in. This has led to shortages that caused prices to spike due to the lack of supply of...</description>
-            </item>
-            <item>
-                <title>Investors Are Reportedly Alarmed That Nvidia’s Quarterly SEC Filing Is Late</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/investors-are-reportedly-alarmed-that-nvidias-quarterly-sec-filin-2769.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/investors-are-reportedly-alarmed-that-nvidias-quarterly-sec-filin-2769.html</guid>
-                <description>This is an inopportune time for a tech giant to be bad at paperwork. → Read original article...</description>
-            </item>
-            <item>
-                <title>Oh, So That’s How Ugly Sonic Got Into the ‘Chip n’ Dale’ Movie</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/oh-so-thats-how-ugly-sonic-got-into-the-chip-n-dale-movie-2755.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/oh-so-thats-how-ugly-sonic-got-into-the-chip-n-dale-movie-2755.html</guid>
-                <description>Once upon a time, the world couldn't stand Ugly Sonic, but then 'Chip n' Dale' helped make him a star. → Read original article...</description>
-            </item>
-            <item>
-                <title>Latest Update: Nvidia, look away. Intel just launched a Super GPU before you did</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-nvidia-look-away-intel-just-launched-a-super-gpu-be-2743.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-nvidia-look-away-intel-just-launched-a-super-gpu-be-2743.html</guid>
-                <description>Intel's first Super-branded Arc GPU brings higher clock speeds, 32GB VRAM and a 260W power budget. Its final price, however, remains unknown. → Read original article...</description>
-            </item>
-            <item>
-                <title>Intel has agreed there is a Hyper-Threading flaw across multiple CPU generations, and a fix may never arrive</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-has-agreed-there-is-a-hyper-threading-flaw-across-multiple--2735.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-has-agreed-there-is-a-hyper-threading-flaw-across-multiple--2735.html</guid>
-                <description>Sources indicate that intel has documented a Hyper-Threading flaw affecting multiple generations of its processors, with no hardware fix presently planned. The concern could delay instruction execution under specific conditions, but its real-world impact remains unclear. → Read o...</description>
-            </item>
-            <item>
-                <title>At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/at-least-300-companies-routed-108-million-in-nvidia-gpus-to-russi-2733.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/at-least-300-companies-routed-108-million-in-nvidia-gpus-to-russi-2733.html</guid>
-                <description>Recent findings suggest that nvidia is facing a massive investigation into how China can get its most advanced chips despite Washington’s efforts to control their exports. However, it seems this isn’t the company’s only problem, as an investigation sponsored by Finland's public b...</description>
-            </item>
-            <item>
-                <title>Cambridge scientists create a $10 chip that could put a medical lab on your wrist</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-2695.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-2695.html</guid>
-                <description>A new optical sensor costing just $10 could bring laboratory-level precision to wearable health monitors, potentially allowing people to track blood glucose without needles. The technology could also transform food testing, industrial quality control, and environmental monitoring...</description>
-            </item>
-            <item>
-                <title>Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-2656.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-2656.html</guid>
-                <description>In a recent development, A Reddit user claims they lost a 4TB Samsung M.2 SSD after sending their Asus gaming laptop to Best Buy for warranty repairs. The customer says the retailer returned their 2025 Asus ROG Zephyrus G16 with its original 1TB SSD installed, but the 4TB drive i...</description>
-            </item>
-            <item>
-                <title>Tech Report: Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-nvidia-sec-filing-puts-boards-huang-reinstatement-und-2652.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/tech-report-nvidia-sec-filing-puts-boards-huang-reinstatement-und-2652.html</guid>
-                <description>It has been revealed that nvidia SEC filing admits control weaknesses 11 days after the board restored Jensen Huang as CEO. What shareholders should ask and the newly introduced Nvidia Stock price is next. → Read original article...</description>
-            </item>
-            <item>
-                <title>Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/russian-overclocker-pushes-ryzen-cpu-to-54-ghz-on-a-pc-inside-an--2626.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/russian-overclocker-pushes-ryzen-cpu-to-54-ghz-on-a-pc-inside-an--2626.html</guid>
-                <description>It has been revealed that there's no shortage of wacky overclocking setups, but this one certainly stands out. A Russian overclocker who goes by ilyakuz33 on HWBot shared a few photos of a Ryzen 5 5600 setup that reached the fourth position on the Cinebench R23 leaderboard for th...</description>
-            </item>
-            <item>
-                <title>Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-slashes-890-off-the-rtx-5070-powered-hp-hyperx-omen-15-g-2558.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/best-buy-slashes-890-off-the-rtx-5070-powered-hp-hyperx-omen-15-g-2558.html</guid>
-                <description>Gaming laptops have become much more expensive because of the ongoing global memory crisis. However, if you are looking for a solid machine that can handle 1440p gaming, the HP HyperX Omen 15 is available for $1,499.99 at Best Buy, down from its original price of $2,389.99. That’...</description>
             </item>
 </channel>
 </rss>
