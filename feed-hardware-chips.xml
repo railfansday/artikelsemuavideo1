@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 22:06:12 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:06:43 -0000</lastBuildDate>
     
+            <item>
+                <title>KTC’s 4K Gaming Screen Has Mini-LED Backlighting And Dual-Refresh Rates</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/ktcs-4k-gaming-screen-has-mini-led-backlighting-and-dual-refresh--4715.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/ktcs-4k-gaming-screen-has-mini-led-backlighting-and-dual-refresh--4715.html</guid>
+                <description>The its newly introduced KTC M27P6S is a 27-inch gaming monitor equipped with 2,304 zone, mini-LED backlighting, a 4K resolution IPS Fast panel and dual-mode refresh rate options. → Read original article...</description>
+            </item>
             <item>
                 <title>Breaking: Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-4711.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermic-4264.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermic-4264.html</guid>
                 <description>Sources indicate that joshua Brown, a former Supermicro sales director, claims that he warned the firm about potential export control violations after it circulated an internal email celebrating a deal with the University of Science and Technology of China (USTC) in July 2023. Ho...</description>
-            </item>
-            <item>
-                <title>HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-s-4232.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-s-4232.html</guid>
-                <description>HP has confirmed that we'll see "a next-generation AMD processor" in its EliteBook X G3a by summer 2027. Although expected that HP would launch a flagship device with AMD's next-gen CPUs, this is the first confirmation we have of any timeline for the Zen 6 rollout. It sets up AMD...</description>
             </item>
 </channel>
 </rss>
