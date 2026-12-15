@@ -4,8 +4,50 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:37:38 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:29:23 -0000</lastBuildDate>
     
+            <item>
+                <title>Latest Update: Quantum-photonic circuits made at chip size by combining materials</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-quantum-photonic-circuits-made-at-chip-size-by-comb-5115.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-quantum-photonic-circuits-made-at-chip-size-by-comb-5115.html</guid>
+                <description>Sources indicate that this is a summary of: Thiel, L. et al. Wafer-scale III–V-on-silicon nitride quantum photonic platform. Nature 660, 78–84 (2026). Access Nature and 54 other Nature Portfolio journals. Get Nature+, our best-value online-access subscription. Receive 51 print pr...</description>
+            </item>
+            <item>
+                <title>Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/open-source-project-splits-one-geforce-rtx-3090-between-four-virt-5044.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/open-source-project-splits-one-geforce-rtx-3090-between-four-virt-5044.html</guid>
+                <description>According to recent reports, developer Luke Hubbard, using Open-IOV-RS, an open-source Linux kernel module he built largely in Rust, has gotten four virtual machines (VMs) to run simultaneously on just one Nvidia GeForce RTX 3090. The latest module runs each VM with an unmodified...</description>
+            </item>
+            <item>
+                <title>Breaking: Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-devs-open-source-program-lets-nvidia-and-amd-gpus-share--4994.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-devs-open-source-program-lets-nvidia-and-amd-gpus-share--4994.html</guid>
+                <description>Kamil Skowron, a developer, released VRAMShare, an open-source Linux project, which allows separate GPUs to share VRAM directly on one PC. As a proof of concept, he paired an Nvidia RTX 3080 12GB and an AMD Radeon RX 6800 XT 16GB together, and they were able to train an AI model ...</description>
+            </item>
+            <item>
+                <title>Latest Update: Five gaming deals that are worth a place on your holiday wish list</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-five-gaming-deals-that-are-worth-a-place-on-your-ho-4992.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-five-gaming-deals-that-are-worth-a-place-on-your-ho-4992.html</guid>
+                <description>From high-refresh-rate gaming monitors to wireless controllers and essential PC accessories, these five gaming deals offer a chance to upgrade your setup without paying full price. → Read original article...</description>
+            </item>
+            <item>
+                <title>TCL is taking up to $500 off its QD-Mini LED gaming monitors this holiday season</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tcl-is-taking-up-to-500-off-its-qd-mini-led-gaming-monitors-this--4967.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/tcl-is-taking-up-to-500-off-its-qd-mini-led-gaming-monitors-this--4967.html</guid>
+                <description>TCL is offering holiday discounts on three QD-Mini LED gaming monitors, with prices starting at $149.99 and savings of up to $500. The lineup includes a Dual Mode 4K display, a 300Hz Full HD monitor, and a 32-inch 4K option. → Read original article...</description>
+            </item>
+            <item>
+                <title>Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-ge-4954.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-ge-4954.html</guid>
+                <description>Sapphire Japan has dropped a heavy hint to suggest that its graphics card prices are set to rise again soon. The leading AMD board partner's language in its X/Twitter post looks purposely unclear (and we've used a machine translation to understand the message). However, the post ...</description>
+            </item>
+            <item>
+                <title>Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-cpus-unlock-native-ddr5-8000-but-32gb-kits-start--4876.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-cpus-unlock-native-ddr5-8000-but-32gb-kits-start--4876.html</guid>
+                <description>Industry observers note that it looks like Intel's upcoming Core Ultra 400 (codenamed Nova Lake) desktop processors may finally be the chips to fully take advantage of today's best RAM. A newly surfaced block diagram for Adlink's upcoming Q970 mini-ITX motherboard indicates that ...</description>
+            </item>
             <item>
                 <title>TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-unt-4848.html</link>
@@ -53,48 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-grab-a-newly-introduced-pre-built-gaming-pc-before--4705.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/industry-news-grab-a-newly-introduced-pre-built-gaming-pc-before--4705.html</guid>
                 <description>Recent findings suggest that it's become incredibly expensive to be able to build a gaming PC yourself. The best deals lie in the pre-builts, with substantial retailers like Newegg and Walmart offering some of the biggest discounts. Recent findings suggest that you don't have to ...</description>
-            </item>
-            <item>
-                <title>Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-first-gaming-optimized-chip-with-massive-l3-cache-breaks-c-4687.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-first-gaming-optimized-chip-with-massive-l3-cache-breaks-c-4687.html</guid>
-                <description>Intel's unreleased Core Ultra 9 4970K BFC, one of the firm's answers to AMD's dominant Ryzen X3D CPUs, has surfaced in Geekbench 7 results. This Nova Lake chip is one of Intel's first to implement its rumored Massive Last Level Cache (bLLC) technology, the long-awaited response t...</description>
-            </item>
-            <item>
-                <title>Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-250-off-4663.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-250-off-4663.html</guid>
-                <description>In a recent development, for those planning an upgrade to a fresh punchy OLED monitor this holiday season, we have a rock-solid deal for you. The Asus ROG Strix XG27AQWMG is currently on sale, with Amazon selling the gaming monitor for $399.99, down from its original list price o...</description>
-            </item>
-            <item>
-                <title>Intel and AMD’s Next-Gen Chips Are Set to Fight Over a PC Wasteland</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-and-amds-next-gen-chips-are-set-to-fight-over-a-pc-wastelan-4519.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-and-amds-next-gen-chips-are-set-to-fight-over-a-pc-wastelan-4519.html</guid>
-                <description>PCs are getting that much more powerful. You're going to have a rough time affording them. → Read original article...</description>
-            </item>
-            <item>
-                <title>Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/save-1500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-more--4512.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/save-1500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-more--4512.html</guid>
-                <description>Recent findings suggest that A massive $1,500 discount on an RTX 5090 gaming PC could be yours if you're quick about it. Newegg has cut this Skytech Gaming Blaze 5 rig down to $8,099.99 right now, netting you a formidable set of specs for a top-spec gaming PC that can do it all, ...</description>
-            </item>
-            <item>
-                <title>Trump’s Two Most Generic-Looking Guys Are Throwing Each Other Under the Nvidia Bus</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/trumps-two-most-generic-looking-guys-are-throwing-each-other-unde-4481.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/trumps-two-most-generic-looking-guys-are-throwing-each-other-unde-4481.html</guid>
-                <description>Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent each blame the other for rampant AI chip smuggling. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-afte-4456.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-afte-4456.html</guid>
-                <description>Sources indicate that just days after his reinstatement as Nvidia CEO, Jensen Huang attended a classified, closed-door hearing with the House Permanent Select Committee on Intelligence on December 10, with lawmakers trying to get to the bottom of his love interest Alice Huang’s i...</description>
-            </item>
-            <item>
-                <title>Discord rebuilt using Rust to reduce impact on PC resources and gaming performance</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-g-4394.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-g-4394.html</guid>
-                <description>Recent findings suggest that discord has remade its app, promising a program that consumes significantly fewer resources when it comes to CPU and RAM usage, with early indications suggesting it is up to 10x less resource-intensive. Project Phoenix is Discord’s rebirth in the work...</description>
             </item>
 </channel>
 </rss>
