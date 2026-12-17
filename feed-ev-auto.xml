@@ -4,8 +4,14 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:53:24 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:26:04 -0000</lastBuildDate>
     
+            <item>
+                <title>Prototype For Future Personal Flying Car Tested In Idaho</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/prototype-for-future-personal-flying-car-tested-in-idaho-6070.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/prototype-for-future-personal-flying-car-tested-in-idaho-6070.html</guid>
+                <description>The prototype for an autnomous, vertical takeoff and landing aircraft aimed at becoming a flying car was set to be tested in Idaho Thursday. → Read original article...</description>
+            </item>
             <item>
                 <title>Meet the autonomous SUV you can actually drive</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/meet-the-autonomous-suv-you-can-actually-drive-5971.html</link>
@@ -83,12 +89,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/the-safety-and-scalability-trade-off-over-20-years-of-autonomous--5129.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/the-safety-and-scalability-trade-off-over-20-years-of-autonomous--5129.html</guid>
                 <description>Industry observers note that safety and scalability are fundamental requirements for artificial intelligence (AI) systems. Autonomous driving, long regarded as one of the most promising domains for physical AI deployment, has continuously advanced its technical capabilities while...</description>
-            </item>
-            <item>
-                <title>This camera gives up seeing the whole picture to keep your privacy intact, and it doesn’t even need a battery</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/this-camera-gives-up-seeing-the-whole-picture-to-keep-your-privac-4956.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/this-camera-gives-up-seeing-the-whole-picture-to-keep-your-privac-4956.html</guid>
-                <description>Columbia built a ball-shaped camera that runs on the light it measures, with no battery, but it needs bright light. → Read original article...</description>
             </item>
 </channel>
 </rss>
