@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 01:00:29 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:00:35 -0000</lastBuildDate>
     
+            <item>
+                <title>Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-cpus-unlock-native-ddr5-8000-but-32gb-kits-start--5934.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intel-nova-lake-cpus-unlock-native-ddr5-8000-but-32gb-kits-start--5934.html</guid>
+                <description>Recent findings suggest that it looks like Intel's upcoming Core Ultra 400 (codenamed Nova Lake) desktop processors may finally be the chips to fully take advantage of today's best RAM. A newly surfaced block diagram for Adlink's upcoming Q970 mini-ITX motherboard indicates that ...</description>
+            </item>
+            <item>
+                <title>NVIDIA RTX Spark is changing the rules of buying a creator laptop</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-rtx-spark-is-changing-the-rules-of-buying-a-creator-laptop-5933.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidia-rtx-spark-is-changing-the-rules-of-buying-a-creator-laptop-5933.html</guid>
+                <description>NVIDIA RTX Spark brings accelerated video editing, 3D rendering, local AI models, and gaming to thin-and-light Windows laptops. Here's how to choose between five 32GB creator models and when upgrading to 64GB or 128GB makes sense. → Read original article...</description>
+            </item>
             <item>
                 <title>Breaking: What Should Executives Look for in a Laptop for Hybrid Work?</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-what-should-executives-look-for-in-a-laptop-for-hybrid-w-5775.html</link>
@@ -88,18 +100,6 @@ Our expert reviewers spend hours testing and comparing product...</description>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/two-stolen-trailers-containing-200-million-in-nvidia-chips-recove-5466.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/two-stolen-trailers-containing-200-million-in-nvidia-chips-recove-5466.html</guid>
                 <description>Industry observers note that california's Inland Empire Cargo Theft Task Force recovered over $200 million in stolen Nvidia hardware, according to a post on X by the Fontana Police Department. The investigation began on December 9 when the Ontario Police Department responded to a...</description>
-            </item>
-            <item>
-                <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-5441.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-5441.html</guid>
-                <description>Researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical and Computer Engineerin...</description>
-            </item>
-            <item>
-                <title>Fresh programmable photonic chip can control how fast light moves</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-5434.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/fresh-programmable-photonic-chip-can-control-how-fast-light-moves-5434.html</guid>
-                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
             </item>
 </channel>
 </rss>
