@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuavideo1/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:22:19 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:54:48 -0000</lastBuildDate>
     
+            <item>
+                <title>Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-upcoming-nova-lake-core-ultra-7-4850k-beats-last-gen-flags-6762.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/intels-upcoming-nova-lake-core-ultra-7-4850k-beats-last-gen-flags-6762.html</guid>
+                <description>Intel's next-generation Nova Lake desktop processors, which appear to be shipping under the Core Ultra 4000 moniker, will compete against some of the best CPUs of our time. Newly leaked Geekbench 7 benchmarks show the unreleased Core Ultra 7 4850K about 10% faster than the Core U...</description>
+            </item>
+            <item>
+                <title>Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings</title>
+                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210--6754.html</link>
+                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210--6754.html</guid>
+                <description>Recent findings suggest that A free open-source tool from developer SimphiweGithub can get certain Nvidia gaming laptops running right again, working around a bug that left their GPUs running at a paltry 210 MHz core clock. The GPUs were improperly throttling due to sensors showi...</description>
+            </item>
             <item>
                 <title>Latest Update: Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/latest-update-brain-inspired-chip-runs-near-absolute-zero-and-cou-6717.html</link>
@@ -83,18 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidias-board-tells-congress-it-spoke-with-trump-admin-a-day-afte-6478.html</link>
                 <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/nvidias-board-tells-congress-it-spoke-with-trump-admin-a-day-afte-6478.html</guid>
                 <description>In a recent development, nvidia's board has told Congress it reinstated Jensen Huang as CEO because it was worried about the tech giant's future and it didn't have an obvious replacement. The board also revealed that it started speaking with Trump administration officials just on...</description>
-            </item>
-            <item>
-                <title>15-year-old AMD GPUs get a Vulkan upgrade thanks to a lone Valve developer</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/15-year-old-amd-gpus-get-a-vulkan-upgrade-thanks-to-a-lone-valve--6418.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/15-year-old-amd-gpus-get-a-vulkan-upgrade-thanks-to-a-lone-valve--6418.html</guid>
-                <description>Recent findings suggest that valve developer Timur Kristóf has once again updated the AMD GCN 1.0 GPUs, which are now 15 years old. The patch improves Vulkan support for select Radeon HD 7000 and RX 200 GPUs under the first-generation architecture. The work updates the open-sourc...</description>
-            </item>
-            <item>
-                <title>Breaking: LG Unveils Its Brightest Ever UltraGear 5K2K OLED Gaming Monitor</title>
-                <link>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-lg-unveils-its-brightest-ever-ultragear-5k2k-oled-gaming-6414.html</link>
-                <guid>https://railfansday.github.io/artikelsemuavideo1/artikel/breaking-lg-unveils-its-brightest-ever-ultragear-5k2k-oled-gaming-6414.html</guid>
-                <description>It has been revealed that third-gen 45-inch 5K2K monitor claims a peak brightness of up to 1700 nits. And also carries a built-in AI assistant. → Read original article...</description>
             </item>
 </channel>
 </rss>
